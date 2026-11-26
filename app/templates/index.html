@@ -34,9 +34,9 @@
     <div class="pf-ledger__paper">
         <h2 id="ledger-title" class="pf-head" data-reveal>My scores<br>and theirs</h2>
         <dl class="pf-ledger__rows" data-reveal-group>
-            <div class="pf-ledger__row"><dt>my SAT total, out of 1600</dt><dd><span class="pf-int" data-roll>{{ tutor.sat }}</span><span class="pf-dec"></span></dd></div>
+            <div class="pf-ledger__row"><dt>my SAT total: Reading and Writing {{ tutor.sat_rw }}, Math {{ tutor.sat_math }}</dt><dd><span class="pf-int" data-roll>{{ tutor.sat }}</span><span class="pf-dec"></span></dd></div>
             <div class="pf-ledger__row"><dt>my IELTS band, out of 9</dt><dd><span class="pf-int" data-roll>{{ tutor.ielts.split('.')[0] }}</span><span class="pf-dec" data-roll>.{{ tutor.ielts.split('.')[1] }}</span></dd></div>
-            <div class="pf-ledger__row"><dt>the highest student total: {{ figures.best.name }}, {{ figures.best_total - tutor.sat }} points above mine</dt><dd><span class="pf-int" data-roll>{{ figures.best_total }}</span><span class="pf-dec"></span></dd></div>
+            <div class="pf-ledger__row"><dt>the highest student total: {{ figures.best.name }}</dt><dd><span class="pf-int" data-roll>{{ figures.best_total }}</span><span class="pf-dec"></span></dd></div>
             <div class="pf-ledger__row"><dt>the average total of the {{ figures.count }} results on this page</dt><dd><span class="pf-int" data-roll>{{ figures.average.split('.')[0] }}</span><span class="pf-dec" data-roll>.{{ figures.average.split('.')[1] }}</span></dd></div>
             <div class="pf-ledger__row"><dt>in Math, the highest section score, reached by {{ figures.top_math_count }} students</dt><dd><span class="pf-int" data-roll>{{ figures.top_math }}</span><span class="pf-dec"></span></dd></div>
         </dl>
@@ -109,7 +109,7 @@
                 <figcaption>The Bolyai Building, University of Szeged.</figcaption>
             </figure>
             <p>Practical understanding comes first. We build your knowledge through focused practice and clear explanations, one skill at a time.</p>
-            <p>My favourite result so far is {{ figures.best.name.split(' ')[0] }}’s {{ figures.best_total }}, {{ figures.best_total - tutor.sat }} points above my own. That is the goal: <mark>students who go further than their teacher.</mark></p>
+            <p>My favourite result so far is {{ figures.best.name.split(' ')[0] }}’s {{ figures.best_total }}, with {{ figures.best.math }} in Math{% if figures.best.math == tutor.sat_math %}, the same as mine{% endif %}.</p>
             <p class="pf-letter__sign">{{ tutor.name }}</p>
             <p class="pf-letter__role">SAT tutor, SAT Factory</p>
         </div>

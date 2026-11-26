@@ -4,7 +4,9 @@ from app.result_content import RESULTS
 TUTOR = {
     'name': 'Boburbek Noraliyev',
     'first_name': 'Boburbek',
-    'sat': 1430,
+    'sat': 1530,
+    'sat_rw': 740,
+    'sat_math': 790,
     'ielts': '8.5',
     'university': 'University of Szeged',
     'scholarship': 'Stipendium Hungaricum',
@@ -37,6 +39,7 @@ REPORT_PROOF = {
     2: '“I achieved my score after just four months of individual lessons.”',
     3: '“I kept working hard, tried again, and earned a score high enough to qualify for a scholarship at a state university.”',
     5: 'Just 10 points from a perfect Math score.',
+    8: 'Improved from 1280 to 1360.',
 }
 
 

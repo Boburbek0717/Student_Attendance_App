@@ -118,7 +118,7 @@ This world covers the public portfolio pages only: the homepage (`app/templates/
 **Key Characteristics:**
 - Paper reports on a navy ground; ground, paper and one lime accent.
 - Condensed 800-weight uppercase display over a plain humanist-grotesque text face.
-- Every score sits on a 400 to 1600 rail with the tutor's 1430 marked on it.
+- Every score sits on a 400 to 1600 rail with the tutor's own score marked on it.
 - Square corners everywhere; edges are notched, torn or perforated like paper.
 - Flat: no shadows, no radius, no gradients.
 - Motion lifts paper into place and fills rails; the finished state is the reduced-motion state.
@@ -207,7 +207,7 @@ Full-bleed action tiles at the foot of the platform panel: 72px tall (60px on ph
 The portfolio bar: logo seal (56px, 44px on phones) on a paper disc, then links in body size with an invisible underline that turns lime on hover and stays lime on the current page (`aria-current`), then the primary button. Shared by both pages through `portfolio_header.html`.
 
 ### Score Report (signature)
-The results page's unit and the homepage hero's sibling. A notched paper card (32px padding, 26px/22px on phones) holding, in order: the student's name (lead, 600), the total in headline numerals with a small "total" caption, the 400 to 1600 rail (8px Paper Shade track, ink fill ending in a lime dot ringed in ink, a thin muted tick at the tutor's 1430 labelled "my 1430"), two section cells in Paper Shade, an optional one-line proof, and an optional quote behind a "Read the story" disclosure with a rotating chevron. The Math cell turns Report Ink in the Math highlights file. Rails fill on scroll; without JavaScript the scale is hidden rather than shown empty.
+The results page's unit and the homepage hero's sibling. A notched paper card (32px padding, 26px/22px on phones) holding, in order: the student's name (lead, 600), the total in headline numerals with a small "total" caption, the 400 to 1600 rail (8px Paper Shade track, ink fill ending in a lime dot ringed in ink, a thin muted tick at the tutor's own score labelled "my" plus that score), two section cells in Paper Shade, an optional one-line proof, and an optional quote behind a "Read the story" disclosure with a rotating chevron. The Math cell turns Report Ink in the Math highlights file. Rails fill on scroll; without JavaScript the scale is hidden rather than shown empty.
 
 ### Results Table and Target Slider
 The homepage ranks every total in a right-aligned tabular table with a 6px ink bar per row; rows below the visitor's chosen target fade to Caption Grey. The target slider is a transparent range input over a Paper Shade track of dots, with a lime thumb ringed in ink.
@@ -217,7 +217,7 @@ The homepage ranks every total in a right-aligned tabular table with a 6px ink b
 ### Do:
 - **Do** put every new public surface on Report Navy with its content on Report Paper pieces, and keep the tokens on `:root` in `portfolio.css`.
 - **Do** set every score in Big Shoulders 800 with tabular numerals, beside a Public Sans caption saying what it is out of.
-- **Do** place any score on the 400 to 1600 rail at its true position, with the tutor's 1430 marked.
+- **Do** place any score on the 400 to 1600 rail at its true position, with the tutor's own score marked.
 - **Do** keep lime to actions, rail markers, focus, selection and the current page.
 - **Do** shape paper by notching, tearing or perforating it, with square corners.
 - **Do** self-host every font, image and script and set per-element positions from JavaScript: the Content Security Policy is `default-src 'self'`, with no inline style attributes and no inline scripts.
