@@ -30,7 +30,7 @@ Name SAT Factory with the SF monogram logo (app/static/branding/sat-factory-logo
 
 ## Evidence on Hand
 - Nine student results with Reading and Writing and Math scores in app/result_content.py; each has a short tag, three have the student's own written quote and six have a one-line summary. The owner confirmed the students agreed to be shown publicly with full names.
-- The owner's scores: SAT 1530 (Reading and Writing 740, Math 790), IELTS 8.5. Languages: English (IELTS 8.5) and Russian (comfortable); no study programme or years are given. Owner-stated: Stipendium Hungaricum scholarship winner; he helps students get into Hungarian universities.
+- The owner's scores: SAT 1530 (Reading and Writing 740, Math 790), IELTS 8.5. Languages: English (IELTS 8.5) and Russian (comfortable); no study programme or years are given. Owner-stated (2026-11-27): he has also taught IELTS and General English for 2+ years, with more than 15 IELTS students reaching 7 or higher. Owner-stated: Stipendium Hungaricum scholarship winner; he helps students get into Hungarian universities.
 - Real screenshots of the platform (fictional demo data) in app/static/portfolio/.
 - No photo of the owner, no university programme or year, no press, reviews or other testimonials. Do not invent any.
 

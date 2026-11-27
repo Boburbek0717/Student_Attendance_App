@@ -146,6 +146,7 @@ body.portfolio-site { margin: 0; padding: 0; border: 0; background: var(--paper)
 .cv__body { display: grid; grid-template-columns: 1fr 58mm; gap: 10mm; margin-top: 14pt; }
 .cv__h2 { margin-bottom: 6pt; padding-bottom: 3pt; border-bottom: 0.75pt solid var(--rule); font: 600 12pt/1.2 var(--serif); }
 .cv section + section { margin-top: 18pt; }
+.cv__item + .cv__item { margin-top: 10pt; }
 .cv__item-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 8pt; }
 .cv__when { color: var(--ink-soft); font-size: 9pt; font-variant-numeric: tabular-nums; }
 .cv ul { margin: 5pt 0 0; padding-left: 13pt; }
