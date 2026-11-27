@@ -1,406 +1,137 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-02T23:56:22+00:00",
+  "generatedAt": "2026-11-27T00:00:00+00:00",
   "title": "Design System: SAT Factory Portfolio",
   "extensions": {
     "colorMeta": {
-      "ground": {
-        "role": "neutral",
-        "displayName": "Report Navy",
-        "canonical": "oklch(23.4% 0.027 247)",
-        "tonalRamp": [
-          "#070c10",
-          "#1f262d",
-          "#3a434c",
-          "#57636e",
-          "#768492",
-          "#9aa7b3",
-          "#bfcbd6",
-          "#e6f0f9"
-        ]
-      },
-      "ground-ink": {
-        "role": "neutral",
-        "displayName": "Ground Ink",
-        "canonical": "oklch(95.4% 0.007 132)",
-        "tonalRamp": [
-          "#0a0c09",
-          "#242622",
-          "#40433f",
-          "#60625e",
-          "#81837f",
-          "#a3a6a1",
-          "#c7cac5",
-          "#edf0eb"
-        ]
-      },
-      "ground-muted": {
-        "role": "neutral",
-        "displayName": "Ground Slate",
-        "canonical": "oklch(79.6% 0.014 234)",
-        "tonalRamp": [
-          "#060c10",
-          "#1f262b",
-          "#3b4348",
-          "#5a6368",
-          "#7b848a",
-          "#9da7ad",
-          "#c1cbd1",
-          "#e6f0f7"
-        ]
-      },
-      "paper": {
-        "role": "neutral",
-        "displayName": "Report Paper",
-        "canonical": "oklch(94.4% 0.003 68)",
-        "tonalRamp": [
-          "#0c0b0a",
-          "#262523",
-          "#434240",
-          "#62615f",
-          "#848280",
-          "#a6a5a3",
-          "#cbc9c7",
-          "#f0eeec"
-        ]
-      },
-      "surface": {
-        "role": "neutral",
-        "displayName": "Paper Shade",
-        "canonical": "oklch(90.2% 0.008 81)",
-        "tonalRamp": [
-          "#0d0b08",
-          "#272521",
-          "#44423e",
-          "#63615c",
-          "#85827d",
-          "#a7a5a0",
-          "#ccc9c4",
-          "#f1eee9"
-        ]
-      },
-      "field": {
-        "role": "neutral",
-        "displayName": "Desk Kraft",
-        "canonical": "oklch(82.2% 0.021 75)",
-        "tonalRamp": [
-          "#0e0b07",
-          "#29241e",
-          "#474139",
-          "#686056",
-          "#8a8175",
-          "#aca499",
-          "#cfc8be",
-          "#f4ede5"
-        ]
-      },
-      "ink": {
-        "role": "neutral",
-        "displayName": "Report Ink",
-        "canonical": "oklch(24.3% 0.022 249)",
-        "tonalRamp": [
-          "#080c0f",
-          "#20262b",
-          "#3c434a",
-          "#59626c",
-          "#79848f",
-          "#9ca6b0",
-          "#c2cad3",
-          "#e8eff7"
-        ]
-      },
-      "ink-hover": {
-        "role": "neutral",
-        "displayName": "Ink Lift",
-        "canonical": "oklch(34.1% 0.028 245)",
-        "tonalRamp": [
-          "#070c10",
-          "#1e262d",
-          "#39434d",
-          "#56636f",
-          "#758592",
-          "#99a7b3",
-          "#bfcbd6",
-          "#e6f0f9"
-        ]
-      },
-      "muted": {
-        "role": "neutral",
-        "displayName": "Caption Grey",
-        "canonical": "oklch(47.3% 0.008 185)",
-        "tonalRamp": [
-          "#080c0c",
-          "#212625",
-          "#3e4342",
-          "#5d6362",
-          "#7d8483",
-          "#a0a7a5",
-          "#c4cbca",
-          "#e9f0ef"
-        ]
-      },
-      "accent": {
-        "role": "primary",
-        "displayName": "Score Lime",
-        "canonical": "oklch(90.9% 0.186 125)",
-        "tonalRamp": [
-          "#041000",
-          "#182d00",
-          "#314d00",
-          "#4c6f00",
-          "#689300",
-          "#8db634",
-          "#b4d973",
-          "#ddfcaa"
-        ]
-      },
-      "accent-hover": {
-        "role": "primary",
-        "displayName": "Bright Lime",
-        "canonical": "oklch(94.6% 0.155 125)",
-        "tonalRamp": [
-          "#050f00",
-          "#1b2c00",
-          "#354b00",
-          "#506d00",
-          "#6e9100",
-          "#93b34f",
-          "#b9d684",
-          "#e1fab6"
-        ]
-      },
-      "accent-ink": {
-        "role": "neutral",
-        "displayName": "Lime Ink",
-        "canonical": "oklch(23.4% 0.027 247)",
-        "tonalRamp": [
-          "#070c10",
-          "#1f262d",
-          "#3a434c",
-          "#57636e",
-          "#768492",
-          "#9aa7b3",
-          "#bfcbd6",
-          "#e6f0f9"
-        ]
-      }
+      "registry-blue": { "role": "primary", "displayName": "Registry Blue", "canonical": "#1f3c88", "tonalRamp": ["#0b1531", "#13234f", "#1f3c88", "#3554a6", "#5a77bf", "#8ea3d6", "#c3cfec", "#eef2fa"] },
+      "blue-wash": { "role": "primary", "displayName": "Registry Wash", "canonical": "rgb(31 60 136 / 0.06)", "tonalRamp": [] },
+      "paper": { "role": "neutral", "displayName": "Record Paper", "canonical": "#ffffff", "tonalRamp": ["#16191d", "#2e3238", "#4b5058", "#70757d", "#9a9ea5", "#c5c8cc", "#e8e9eb", "#ffffff"] },
+      "ink": { "role": "neutral", "displayName": "Record Ink", "canonical": "#16191d", "tonalRamp": ["#16191d", "#2e3238", "#4b5058", "#70757d", "#9a9ea5", "#c5c8cc", "#e8e9eb", "#ffffff"] },
+      "ink-soft": { "role": "neutral", "displayName": "Soft Ink", "canonical": "#4b5058", "tonalRamp": ["#16191d", "#2e3238", "#4b5058", "#70757d", "#9a9ea5", "#c5c8cc", "#e8e9eb", "#ffffff"] },
+      "rule": { "role": "neutral", "displayName": "Hairline Rule", "canonical": "rgb(22 25 29 / 0.16)", "tonalRamp": [] },
+      "track": { "role": "neutral", "displayName": "Scale Track", "canonical": "rgb(22 25 29 / 0.1)", "tonalRamp": [] }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "The page name block: the tutor's name on the homepage card, the results page h1. Uppercase, two masked lines."
-      },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Section and file headings (uppercase) and every large score figure."
-      },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Secondary figures: section scores in reports, totals in the results table."
-      },
-      "lead": {
-        "displayName": "Lead",
-        "purpose": "One-sentence intros and panel copy, 26-40ch."
-      },
-      "body": {
-        "displayName": "Body",
-        "purpose": "Running text; 600 for names and actions; italic only on the letter signature."
-      },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Captions, scale ends, units, table heads, imprint."
-      }
+      "figure": { "displayName": "Figure", "purpose": "The two headline scores only (SAT total, IELTS band); the SAT figure is blue." },
+      "display": { "displayName": "Display", "purpose": "The holder's name or the page title." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings." },
+      "lead": { "displayName": "Lead", "purpose": "The one-sentence introduction beside the name; the same serif sets student quotes." },
+      "body": { "displayName": "Body", "purpose": "Prose (68ch) and table cells." },
+      "label": { "displayName": "Label", "purpose": "Figure labels, margin-note terms, buttons; at 400 weight, captions and column headers in soft ink." }
     },
     "shadows": [],
-    "shapes": [
-      {
-        "name": "notch-report",
-        "value": "polygon(20px 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%, 0 20px)",
-        "purpose": "Top-corner notch on score reports and the results back card (28px on the hero card)."
-      },
-      {
-        "name": "tear",
-        "value": "var(--tear)",
-        "purpose": "Zigzag torn top and bottom edge of quote slips."
-      },
-      {
-        "name": "perforation",
-        "value": "border-top: 10px dotted var(--ground)",
-        "purpose": "Perforated rule on the ledger (7px on the letter stub)."
-      }
+    "rules": [
+      { "name": "section-rule", "value": "2px solid #16191d", "purpose": "Opens every section and the footer." },
+      { "name": "header-rule", "value": "1px solid #16191d", "purpose": "Under table column headers." },
+      { "name": "hairline", "value": "1px solid rgb(22 25 29 / 0.16)", "purpose": "Table rows, bar bottom, margin column, image borders, resume sheet edge." }
     ],
     "motion": [
-      {
-        "name": "ease-out",
-        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
-        "purpose": "Hover, press and small rises."
-      },
-      {
-        "name": "ease-expo",
-        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Paper arrivals, line reveals, rail fills, number rolls."
-      },
-      {
-        "name": "ease-in-out",
-        "value": "cubic-bezier(0.76, 0, 0.24, 1)",
-        "purpose": "Platform plate wipe."
-      },
-      {
-        "name": "t-press",
-        "value": "140ms",
-        "purpose": "Press scale (0.97 buttons, 0.98 cells)."
-      },
-      {
-        "name": "t-hover",
-        "value": "180ms",
-        "purpose": "Underline and background hover changes."
-      },
-      {
-        "name": "t-ui",
-        "value": "240ms",
-        "purpose": "State changes: tabs, disclosure chevron, slip straighten."
-      },
-      {
-        "name": "t-reveal",
-        "value": "800ms",
-        "purpose": "Scroll reveals; all entrances only under prefers-reduced-motion: no-preference."
-      }
+      { "name": "button-fill", "value": "150ms ease", "purpose": "Background and colour change on button hover; the only transition in the world." }
     ],
     "breakpoints": [
-      {
-        "name": "narrow",
-        "value": "379px"
-      },
-      {
-        "name": "phone",
-        "value": "719px"
-      },
-      {
-        "name": "tablet",
-        "value": "1023px"
-      }
+      { "name": "phone", "value": "max-width: 639px" },
+      { "name": "tablet", "value": "max-width: 899px" },
+      { "name": "print", "value": "@page A4, margin 0; resume fits one sheet" }
+    ],
+    "constraints": [
+      "CSP default-src 'self': no inline style attributes, no inline scripts, no third-party fonts or assets.",
+      "The public pages ship no JavaScript; score bars are inline SVG sized by attributes.",
+      "Print: bar, download action, demo notice and skip link hidden; resume sheet 210mm, unbreakable, one A4 page.",
+      "Scope: public portfolio pages only (homepage, results, resume). The course portal uses app/static/style.css and is outside this system."
     ]
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Outline Button",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "The one lime action per view: bar action, visit-card foot.",
-      "html": "<a class=\"ds-btn-primary\" href=\"#\">See the results</a>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 0; border-radius: 0; background: var(--accent, #c4f65d); color: var(--accent-ink, #131f2a); font: 600 1.0625rem/1.2 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); text-decoration: none; transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; } .ds-btn-primary:hover { background: var(--accent-hover, #d6ff86); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:focus-visible { outline: 3px solid var(--accent, #c4f65d); outline-offset: 4px; }"
+      "refersTo": "button-outline",
+      "description": "The bar's single action (Download resume, contact or dashboard).",
+      "html": "<a class=\"ds-button\" href=\"#\">Download resume (PDF)</a>",
+      "css": ".ds-button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid #16191d; border-radius: 0; background: none; color: #16191d; font: 600 0.875rem/1.2 \"Public Sans\", \"Segoe UI\", Arial, sans-serif; text-decoration: none; transition: background-color 150ms ease, color 150ms ease; } .ds-button:hover { background: #16191d; color: #fff; } .ds-button:focus-visible { outline: 2px solid #1f3c88; outline-offset: 3px; }"
     },
     {
-      "name": "Ink Button",
+      "name": "Solid Button",
       "kind": "button",
-      "refersTo": "button-ink",
-      "description": "The action when it sits on paper, as on the letter stub.",
-      "html": "<a class=\"ds-btn-ink\" href=\"#\">Try a free practice question</a>",
-      "css": ".ds-btn-ink { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border: 0; border-radius: 0; background: var(--ink, #18212a); color: var(--paper, #eeecea); font: 600 1.0625rem/1.2 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); text-decoration: none; transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease; } .ds-btn-ink:hover { background: #2c3a46; } .ds-btn-ink:active { transform: scale(0.97); } .ds-btn-ink:focus-visible { outline: 3px solid var(--ink, #18212a); outline-offset: 4px; }"
+      "refersTo": "button-solid",
+      "description": "The resume page's one download action.",
+      "html": "<a class=\"ds-button-solid\" href=\"#\">Download resume (PDF)</a>",
+      "css": ".ds-button-solid { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid #16191d; border-radius: 0; background: #16191d; color: #fff; font: 600 0.875rem/1.2 \"Public Sans\", \"Segoe UI\", Arial, sans-serif; text-decoration: none; transition: background-color 150ms ease, color 150ms ease; } .ds-button-solid:hover { background: #1f3c88; border-color: #1f3c88; } .ds-button-solid:focus-visible { outline: 2px solid #1f3c88; outline-offset: 3px; }"
     },
     {
-      "name": "Portfolio Bar",
+      "name": "Record Bar",
       "kind": "nav",
       "refersTo": "nav-link",
-      "description": "Shared bar: logo seal, centred links with a lime underline for hover and the current page, primary action.",
-      "html": "<header class=\"ds-bar\"><span class=\"ds-bar__seal\"></span><nav class=\"ds-bar__nav\"><a href=\"#\" aria-current=\"page\">Results</a><a href=\"#\">About me</a><a href=\"#\">Free practice</a></nav><a class=\"ds-bar__btn\" href=\"#\">Back to my portfolio</a></header>",
-      "css": ".ds-bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; padding: 20px 24px; background: var(--ground, #131f2a); color: var(--ground-ink, #eef1ec); font: 400 1.0625rem/1.55 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); } .ds-bar__seal { width: 44px; height: 44px; border-radius: 50%; background: var(--paper, #eeecea); } .ds-bar__nav { display: flex; gap: 28px; } .ds-bar__nav a { color: inherit; white-space: nowrap; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 0.08em; text-underline-offset: 0.3em; transition: text-decoration-color 180ms ease; } .ds-bar__nav a:hover, .ds-bar__nav a[aria-current=\"page\"] { text-decoration-color: var(--accent, #c4f65d); } .ds-bar__nav a:focus-visible { outline: 3px solid var(--accent, #c4f65d); outline-offset: 4px; } .ds-bar__btn { justify-self: end; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: var(--accent, #c4f65d); color: var(--accent-ink, #131f2a); font-weight: 600; text-decoration: none; } .ds-bar__btn:hover { background: var(--accent-hover, #d6ff86); }"
+      "description": "Logo and name, small ink links, current page in blue, hairline below.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-bar-home\" href=\"#\">Boburbek Noraliyev</a><nav class=\"ds-bar-nav\"><a href=\"#\">Record</a><a href=\"#\" aria-current=\"page\">Students' results</a><a href=\"#\">Resume</a></nav></header>",
+      "css": ".ds-bar { display: flex; align-items: center; gap: 24px 32px; flex-wrap: wrap; padding: 20px 24px; border-bottom: 1px solid rgb(22 25 29 / 0.16); background: #fff; } .ds-bar-home { color: #16191d; font: 600 1.0625rem/1.2 \"Source Serif 4\", Georgia, serif; text-decoration: none; } .ds-bar-nav { display: flex; gap: 4px 24px; margin-left: auto; font: 400 0.875rem/1.6 \"Public Sans\", Arial, sans-serif; } .ds-bar-nav a { color: #16191d; text-decoration: none; padding: 10px 0; } .ds-bar-nav a:hover, .ds-bar-nav a[aria-current=\"page\"] { color: #1f3c88; text-decoration: underline; text-underline-offset: 0.35em; } .ds-bar-nav a:focus-visible { outline: 2px solid #1f3c88; outline-offset: 3px; }"
     },
     {
-      "name": "Text Link",
+      "name": "Headline Figure",
       "kind": "custom",
-      "refersTo": "nav-link",
-      "description": "Underline at 35% of the current colour, full colour on hover.",
-      "html": "<a class=\"ds-link\" href=\"#\">Every score card, with stories</a>",
-      "css": ".ds-link { color: var(--ink, #18212a); font: 600 1.0625rem/1.55 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); text-decoration: underline; text-decoration-thickness: 0.07em; text-underline-offset: 0.22em; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); transition: text-decoration-color 180ms ease; } .ds-link:hover { text-decoration-color: currentColor; } .ds-link:focus-visible { outline: 3px solid var(--ink, #18212a); outline-offset: 4px; }"
+      "refersTo": "score-scale",
+      "description": "Monumental serif score with label, breakdown and the 400-1600 scale.",
+      "html": "<div class=\"ds-figure\"><p class=\"ds-figure-value\">1530</p><p class=\"ds-figure-label\">SAT total, out of 1600</p><p class=\"ds-figure-detail\">Reading and Writing 740 · Math 790</p><svg class=\"ds-scale ds-scale-own\" viewBox=\"0 0 1200 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect class=\"ds-scale-track\" width=\"1200\" height=\"8\"/><rect class=\"ds-scale-fill\" width=\"1130\" height=\"8\"/></svg></div>",
+      "css": ".ds-figure { font-family: \"Public Sans\", Arial, sans-serif; color: #16191d; } .ds-figure p { margin: 0; } .ds-figure-value { font: 400 clamp(4.5rem, 2rem + 8vw, 9rem)/0.95 \"Source Serif 4\", Georgia, serif; letter-spacing: -0.03em; font-variant-numeric: lining-nums tabular-nums; color: #1f3c88; } .ds-figure-label { margin-top: 12px; font-weight: 600; font-size: 0.875rem; } .ds-figure-detail { font-size: 0.875rem; color: #4b5058; } .ds-scale { display: block; width: 100%; max-width: 320px; height: 6px; margin-top: 16px; } .ds-scale-track { fill: rgb(22 25 29 / 0.1); } .ds-scale-fill { fill: #16191d; } .ds-scale-own .ds-scale-fill { fill: #1f3c88; }"
     },
     {
-      "name": "Action Cell",
-      "kind": "button",
-      "refersTo": "cell",
-      "description": "Full-bleed action tile at the foot of a paper panel, shade or ink.",
-      "html": "<div class=\"ds-cells\"><a class=\"ds-cell ds-cell--ink\" href=\"#\">Try free practice</a><a class=\"ds-cell\" href=\"#\">Open the portal</a></div>",
-      "css": ".ds-cells { display: grid; grid-template-columns: 1fr 1fr; } .ds-cell { display: flex; align-items: center; min-height: 72px; padding: 0 22px; background: var(--surface, #e1ded9); color: var(--ink, #18212a); font: 600 1.0625rem/1.2 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); text-decoration: none; transition: background-color 180ms ease, transform 140ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-cell:hover { background: #d7d2c7; } .ds-cell:active { transform: scale(0.98); } .ds-cell--ink { background: var(--ink, #18212a); color: var(--paper, #eeecea); } .ds-cell--ink:hover { background: #2c3a46; } .ds-cell:focus-visible { outline: 3px solid var(--ink, #18212a); outline-offset: 4px; }"
+      "name": "Results Row",
+      "kind": "custom",
+      "refersTo": "score-scale",
+      "description": "Ruled results table row: name, section scores, serif total over the shared scale with the holder's blue mark; row turns blue on hover.",
+      "html": "<table class=\"ds-results\"><thead><tr><th>Student</th><th class=\"ds-num\">Math</th><th class=\"ds-total\">Total</th></tr></thead><tbody><tr><th><a href=\"#\">Javohir Allonazarov</a></th><td class=\"ds-num\">790</td><td class=\"ds-total\"><span class=\"ds-total-value\">1470</span><svg class=\"ds-scale\" viewBox=\"0 0 1200 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><rect class=\"ds-scale-track\" width=\"1200\" height=\"8\"/><rect class=\"ds-scale-fill\" width=\"1070\" height=\"8\"/><rect class=\"ds-scale-mine\" x=\"1128\" width=\"4\" height=\"8\"/></svg></td></tr></tbody></table>",
+      "css": ".ds-results { width: 100%; border-collapse: collapse; font: 400 1.0625rem/1.6 \"Public Sans\", Arial, sans-serif; font-variant-numeric: tabular-nums; color: #16191d; } .ds-results th, .ds-results td { padding: 16px 0 14px; border-bottom: 1px solid rgb(22 25 29 / 0.16); text-align: left; vertical-align: top; } .ds-results thead th { padding-top: 0; border-bottom: 1px solid #16191d; font-size: 0.875rem; font-weight: 400; color: #4b5058; } .ds-results tbody th { font-weight: 600; } .ds-results tbody th a { color: #16191d; text-decoration: none; } .ds-results .ds-num { width: 9rem; padding-left: 16px; text-align: right; } .ds-results .ds-total { width: 30%; padding-left: 32px; } .ds-total-value { display: block; font: 600 1.25rem/1.2 \"Source Serif 4\", Georgia, serif; } .ds-scale { display: block; width: 100%; height: 6px; margin-top: 8px; } .ds-scale-track { fill: rgb(22 25 29 / 0.1); } .ds-scale-fill { fill: #16191d; } .ds-scale-mine { fill: #1f3c88; } .ds-results tbody tr:hover th a { color: #1f3c88; text-decoration: underline; } .ds-results tbody tr:hover .ds-total-value { color: #1f3c88; } .ds-results tbody tr:hover .ds-scale-fill { fill: #1f3c88; } .ds-results a:focus-visible { outline: 2px solid #1f3c88; outline-offset: 3px; }"
     },
     {
-      "name": "Tabs",
-      "kind": "chip",
-      "description": "Plain muted text; the selected tab takes ink and a 3px underline.",
-      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Dashboard</button><button role=\"tab\" aria-selected=\"false\">Practice</button><button role=\"tab\" aria-selected=\"false\">Assignments</button></div>",
-      "css": ".ds-tabs { display: flex; flex-wrap: wrap; gap: 8px 28px; background: var(--paper, #eeecea); padding: 16px; } .ds-tabs button { appearance: none; min-height: 44px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--muted, #575d5c); font: 400 1.0625rem/1.2 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); cursor: pointer; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 3px; text-underline-offset: 0.5em; transition: color 180ms ease, text-decoration-color 240ms ease; } .ds-tabs button:hover { color: var(--ink, #18212a); } .ds-tabs button[aria-selected=\"true\"] { color: var(--ink, #18212a); text-decoration-color: var(--ink, #18212a); } .ds-tabs button:focus-visible { outline: 3px solid var(--ink, #18212a); outline-offset: 4px; }"
+      "name": "Margin Notes",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Definition list in the margin column beside the figures.",
+      "html": "<dl class=\"ds-notes\"><dt>Stipendium Hungaricum</dt><dd>The Hungarian Government's scholarship programme for international students.</dd><dt>SAT scale</dt><dd>Totals run from 400 to 1600.</dd></dl>",
+      "css": ".ds-notes { margin: 0; padding-left: 20px; border-left: 1px solid rgb(22 25 29 / 0.16); font: 400 0.875rem/1.6 \"Public Sans\", Arial, sans-serif; color: #4b5058; } .ds-notes dt { color: #16191d; font-weight: 600; } .ds-notes dd { margin: 0; } .ds-notes dd + dt { margin-top: 16px; }"
     },
     {
-      "name": "Score Report",
+      "name": "Section Head",
       "kind": "card",
-      "refersTo": "report",
-      "description": "Signature unit: notched paper card with total, 400-1600 rail marking the tutor's own score, section cells and a story disclosure.",
-      "html": "<article class=\"ds-report\"><h3 class=\"ds-report__name\">Student name</h3><p class=\"ds-report__total\"><span class=\"ds-report__score\">1470</span><span class=\"ds-report__of\">total</span></p><div class=\"ds-report__rail\"><span class=\"ds-report__fill\"></span><span class=\"ds-report__mine\"></span></div><div class=\"ds-report__ticks\"><span>400</span><span>1600</span></div><dl class=\"ds-report__sections\"><div><dt>Reading and Writing</dt><dd>720</dd></div><div><dt>Math</dt><dd>750</dd></div></dl><details class=\"ds-report__story\"><summary>Read the story</summary><p>Quote text.</p></details></article>",
-      "css": ".ds-report { display: grid; gap: 14px; width: 340px; padding: 32px 32px 28px; background: var(--paper, #eeecea); color: var(--ink, #18212a); font: 400 1.0625rem/1.55 var(--font-text, \"Public Sans\", \"Helvetica Neue\", Arial, sans-serif); clip-path: polygon(20px 0, calc(100% - 20px) 0, 100% 20px, 100% 100%, 0 100%, 0 20px); } .ds-report__name { margin: 0; font-size: 1.375rem; font-weight: 600; line-height: 1.2; } .ds-report__total { display: flex; align-items: baseline; gap: 14px; margin: 10px 0 0; } .ds-report__score { font: 800 4rem/0.9 var(--font-display, \"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif); font-variant-numeric: tabular-nums; } .ds-report__of, .ds-report__ticks, .ds-report__sections dt { font-size: 0.8125rem; color: var(--muted, #575d5c); } .ds-report__rail { position: relative; height: 8px; background: var(--surface, #e1ded9); } .ds-report__fill { position: absolute; z-index: 1; inset: 0 auto 0 0; width: 89.17%; background: var(--ink, #18212a); } .ds-report__fill::after { content: \"\"; position: absolute; top: 50%; right: -9px; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--accent, #c4f65d); border: 4px solid var(--ink, #18212a); box-sizing: border-box; } .ds-report__mine { position: absolute; top: -5px; bottom: -5px; left: 94.167%; width: 4px; margin-left: -2px; background: var(--muted, #575d5c); border-inline: 1px solid var(--paper, #eeecea); } .ds-report__ticks { display: flex; justify-content: space-between; font-variant-numeric: tabular-nums; } .ds-report__sections { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 8px 0 0; } .ds-report__sections div { padding: 12px 14px 14px; background: var(--surface, #e1ded9); } .ds-report__sections dd { margin: 2px 0 0; font: 800 1.5rem/1 var(--font-display, \"Big Shoulders\", \"Arial Narrow\", Arial, sans-serif); font-variant-numeric: tabular-nums; } .ds-report__story summary { min-height: 44px; display: flex; align-items: center; font-weight: 600; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); text-underline-offset: 0.22em; } .ds-report__story summary:hover { text-decoration-color: currentColor; } .ds-report__story summary:focus-visible { outline: 3px solid var(--ink, #18212a); outline-offset: 3px; }"
+      "refersTo": "",
+      "description": "2px ink rule, serif heading, soft-ink summary in the margin columns.",
+      "html": "<section class=\"ds-section\"><h2>My students' results</h2><p>9 students. Average total 1356.7; highest 1470.</p></section>",
+      "css": ".ds-section { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; align-items: baseline; padding-top: 28px; border-top: 2px solid #16191d; } .ds-section h2 { margin: 0; font: 600 clamp(1.5rem, 1.2rem + 1vw, 2rem)/1.2 \"Source Serif 4\", Georgia, serif; letter-spacing: -0.01em; color: #16191d; } .ds-section p { margin: 0; font: 400 1.0625rem/1.6 \"Public Sans\", Arial, sans-serif; color: #4b5058; }"
     }
   ],
   "narrative": {
-    "northStar": "The Score Report Stationery",
-    "overview": "The public pages are printed as SAT Factory's own stationery: a score report, its ledger, torn quote slips, a letter with a tear-off stub, the back of the card. Every paper piece sits on one deep navy ground, and the figures on it are set the way an official report sets them, large condensed numerals over small plain captions. The page is a CV for universities and employers, so the stationery carries real numbers and nothing decorative stands in for them.\n\nDensity is low and deliberate. Paper pieces are large, separated by generous navy, and laid on a 12-column grid that lets headings and figures sit on opposite sides of the page. Depth comes from paper on ground, overlap and slight rotation, never from shadows. The one lime accent is a signal colour: the primary action, the marker on a score rail, keyboard focus and the current page.\n\nThis world covers the public portfolio pages only: the homepage (`app/templates/index.html`) and the results page (`app/templates/results.html`), sharing `app/static/portfolio.css`, `portfolio.js` and the portfolio bar and head partials, and exported as static files to GitHub Pages. The course portal (login, teacher and student dashboards, question practice) still uses the older `app/static/style.css` and its own stylesheets and is not part of this system.",
+    "northStar": "The Academic Record",
+    "overview": "The public portfolio reads as an official academic record, in the manner of a European Diploma Supplement or a university transcript: every claim is an entry, and its evidence sits beside it. White record paper, near-black ink and a single registry-blue ink that marks only the entry in focus. Hierarchy comes from type size, ruled lines and a strict twelve-column grid, never from colour fields, cards or shadows.\n\nDensity is that of a well-set document: generous section spacing (56-96px between sections), tight ruled tables inside them, prose held to a 68-character measure. Two figures, the SAT total and the IELTS band, are set at monumental serif size; everything else is quiet. A margin column of short definitions explains terms the reader may not know. Every SAT score, the holder's and the students', is drawn on one shared 400-1600 scale as a thin bar.\n\nThe world replaces an earlier dark navy \"score-report stationery\" look entirely; only the SF monogram logo and the facts were carried over. It covers the public pages only: the homepage, the results page and the one-page resume (plus its printed PDF). The course portal (dashboards, practice, login) still runs on `app/static/style.css` and is outside this system; its screenshots appear on the homepage as product evidence, not as part of the world.",
     "keyCharacteristics": [
-      "Paper reports on a navy ground; ground, paper and one lime accent.",
-      "Condensed 800-weight uppercase display over a plain humanist-grotesque text face.",
-      "Every score sits on a 400 to 1600 rail with the tutor's own score marked on it.",
-      "Square corners everywhere; edges are notched, torn or perforated like paper.",
-      "Flat: no shadows, no radius, no gradients.",
-      "Motion lifts paper into place and fills rails; the finished state is the reduced-motion state."
+      "Two inks plus one: near-black on white, registry blue reserved for the entry in focus.",
+      "Serif (Source Serif 4) for the name, headings, lead and figures; sans (Public Sans) for data, prose and labels; tabular figures in every number column.",
+      "Ruled tables and heavy 2px section rules instead of containers.",
+      "One shared 400-1600 scale for every SAT score.",
+      "A margin column of definitions beside the headline figures.",
+      "Square corners everywhere; no shadows; no JavaScript."
     ],
     "rules": [
-      {
-        "name": "The Signal Lime Rule",
-        "body": "Lime marks something you can act on or a position on a scale: the primary action, a rail marker, focus, the current page. It is never a fill for panels, headings or body text, and never sits on paper as a background larger than a button.",
-        "section": "colors"
-      },
-      {
-        "name": "The Paper On Ground Rule",
-        "body": "Content lives on paper, paper lives on navy. Ink text never sits directly on the ground, and ground-ink text never sits on paper.",
-        "section": "colors"
-      },
-      {
-        "name": "The Numerals Speak Rule",
-        "body": "Every score is set in Big Shoulders 800 with tabular numerals and sits beside a small Public Sans caption that says what it is out of. A figure is never set in the text face, and a caption is never set in the display face.",
-        "section": "typography"
-      },
-      {
-        "name": "The Two Faces Rule",
-        "body": "Big Shoulders is for names, headings and numbers; Public Sans is for everything read as a sentence. Italic appears only on the letter's signature.",
-        "section": "typography"
-      },
-      {
-        "name": "The Real Positions Rule",
-        "body": "A rail fill, marker or dot is placed at its true position on the 400 to 1600 scale ((score - 400) / 12 percent). Because the Content Security Policy forbids inline style attributes, these per-element positions are set from `portfolio.js`, never written into the markup.",
-        "section": "layout"
-      },
-      {
-        "name": "The No Shadow Rule",
-        "body": "Separation is paper against ground or shade against paper. A drop shadow, glow or blur never stands in for it.",
-        "section": "elevation"
-      },
-      {
-        "name": "The Paper Edge Rule",
-        "body": "A paper piece is shaped by how paper is cut, notched, torn or perforated, never by rounding its corners.",
-        "section": "shapes"
-      }
+      { "name": "The Entry in Focus Rule", "body": "Blue marks only what the reader should look at now: the holder's own score, a link, the current page, the hovered row, the focused control. Never use it for decoration, section backgrounds or headings.", "section": "colors" },
+      { "name": "The Two Inks Rule", "body": "Every other mark on the page is ink or soft ink on white. No secondary accent, no tinted panels, no gradients.", "section": "colors" },
+      { "name": "The Tabular Figures Rule", "body": "Every number that sits in a column or is compared (scores, totals, dates) uses tabular numerals.", "section": "typography" },
+      { "name": "The Serif Is for Names and Numbers Rule", "body": "Serif carries the name, headings, the lead, quotes and the scores; data, prose and labels stay in Public Sans.", "section": "typography" },
+      { "name": "The Ruled Not Raised Rule", "body": "Group content with a rule and spacing, never with a card, a tinted panel or a shadow.", "section": "elevation" }
     ],
     "dos": [
-      "**Do** put every new public surface on Report Navy with its content on Report Paper pieces, and keep the tokens on `:root` in `portfolio.css`.",
-      "**Do** set every score in Big Shoulders 800 with tabular numerals, beside a Public Sans caption saying what it is out of.",
-      "**Do** place any score on the 400 to 1600 rail at its true position, with the tutor's own score marked.",
-      "**Do** keep lime to actions, rail markers, focus, selection and the current page.",
-      "**Do** shape paper by notching, tearing or perforating it, with square corners.",
-      "**Do** self-host every font, image and script and set per-element positions from JavaScript: the Content Security Policy is `default-src 'self'`, with no inline style attributes and no inline scripts.",
-      "**Do** make the reduced-motion state the finished state: entrances, fills and rolls only run under `prefers-reduced-motion: no-preference`."
+      "**Do** keep registry blue to the entry in focus: the holder's own score, links, the current page, hovered rows and focus.",
+      "**Do** draw every SAT score on the one shared 400-1600 scale.",
+      "**Do** set every compared number in tabular figures.",
+      "**Do** separate sections with the 2px ink rule and group rows with hairlines.",
+      "**Do** hold prose to 68ch and keep the lead beside the name in columns 8-12.",
+      "**Do** keep the public pages free of JavaScript and inline style attributes: the CSP is `default-src 'self'`, so any styling goes in `portfolio.css` and any sizing in SVG attributes.",
+      "**Do** keep the resume on one A4 page in print."
     ],
     "donts": [
-      "**Don't** round the corners of paper pieces, buttons or cells.",
-      "**Don't** add drop shadows, glows or blurs for depth.",
-      "**Don't** fill panels, headings or body text with lime, or put lime on paper larger than a button.",
-      "**Don't** set figures in the text face or sentences in the display face.",
-      "**Don't** apply this system to the course portal pages, which still run on `app/static/style.css`."
+      "**Don't** add a second accent colour, tinted panels or gradients.",
+      "**Don't** use cards, shadows or rounded corners.",
+      "**Don't** put a small uppercase label above a heading; headings stand alone.",
+      "**Don't** load fonts or assets from third-party hosts; fonts are self-hosted in `app/static/fonts/`.",
+      "**Don't** apply this system to the course portal pages, which still use `app/static/style.css`."
     ]
   }
 }

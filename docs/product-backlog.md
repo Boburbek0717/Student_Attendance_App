@@ -1084,3 +1084,21 @@ Verification: impeccable finish review (disposition fix, six of seven fixes scor
 resolved after one batch); guarded check.py passed 280 Python tests and 22 Node checks;
 portfolio, export and auth tests re-run after the final template edit. Open for the
 owner: student name order is mixed (three names surname first).
+
+
+## Portfolio redesign and resume — 2026-11-27
+
+Owner asked for "a complete design overhaul using the Impeccable skill to make it look
+professional and cleaner" and "a one page clean resume". Kept only the logo and the facts.
+The impeccable direction round dealt "The Academic Record" (European Diploma Supplement and
+university transcripts); the owner delegated the pick, so the assigned direction was built:
+white record paper, near-black ink, one registry blue for the entry in focus, Source Serif 4
+with Public Sans, ruled tables, every score on one 400–1600 SVG scale. Homepage, results and
+the new /resume page share partials and a print stylesheet; the public pages ship no
+JavaScript. The resume PDF (app/static/resume/) is printed from resume.html with headless
+Chrome and must be reprinted when its facts change. Removed the old fonts, photos and scripts.
+DESIGN.md and .impeccable/design.json were overwritten for the new world.
+
+Verification: impeccable finish review returned ship after one fix round (8 fixes) and one
+regression round (3 fixes); guarded check.py passed 282 Python tests and 22 Node checks;
+exported pages checked at 1440/768/390 px with no horizontal overflow; PDF is one A4 page.

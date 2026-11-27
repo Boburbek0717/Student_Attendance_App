@@ -1,18 +1,19 @@
-{# Shared portfolio bar; `portfolio_page` is 'home' or 'results'. #}
-{% set on_home = portfolio_page == 'home' %}
+{# Shared portfolio bar; `portfolio_page` is 'home', 'results' or 'resume'. #}
 {% set contact = tutor.contact %}
-<header class="pf-bar">
-    <a class="pf-bar__mark" href="/" aria-label="SAT Factory home">
-        <img src="{{ url_for('static', path='/branding/sat-factory-logo.png') }}" alt="SAT Factory" width="56" height="56">
+<header class="rec-bar">
+    <a class="rec-bar__home" href="/">
+        <img src="{{ url_for('static', path='/branding/sat-factory-logo.png') }}" alt="SAT Factory" width="40" height="40">
+        <span>{{ tutor.name }}</span>
     </a>
-    <nav class="pf-bar__nav" aria-label="Main navigation">
-        {% if on_home %}<a href="#results">Results</a>{% else %}<a href="/results" aria-current="page">Results</a>{% endif %}
-        <a href="{{ '#about' if on_home else '/#about' }}">About me</a>
+    <nav class="rec-bar__nav" aria-label="Main navigation">
+        <a href="/#record">Record</a>
+        <a href="/results" {% if portfolio_page == 'results' %}aria-current="page"{% endif %}>Students’ results</a>
+        <a href="/#platform">Platform</a>
+        <a href="/resume" {% if portfolio_page == 'resume' %}aria-current="page"{% endif %}>Resume</a>
         {% if tutor.app_links %}<a href="/questions">Free practice</a>
         {% if not user %}<a href="/login">Course portal</a>{% endif %}{% endif %}
     </nav>
-    {% if user %}<a class="pf-button" href="/{{ user.role }}">Go to my dashboard</a>
-    {% elif contact %}<a class="pf-button" href="{{ contact.href }}">{{ contact.label }}</a>
-    {% elif on_home %}<a class="pf-button" href="#results">See the results</a>
-    {% else %}<a class="pf-button" href="/">Back to my portfolio</a>{% endif %}
+    {% if user %}<a class="rec-button" href="/{{ user.role }}">Go to my dashboard</a>
+    {% elif contact %}<a class="rec-button" href="{{ contact.href }}">{{ contact.label }}</a>
+    {% else %}<a class="rec-button" href="{{ url_for('static', path='/resume/boburbek-noraliyev-resume.pdf') }}" download>Download resume (PDF)</a>{% endif %}
 </header>

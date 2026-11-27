@@ -1,73 +1,21 @@
 {% extends "base.html" %}
+{% from "portfolio_macros.html" import results_table %}
 {% block title %}My students’ results · {{ tutor.name }} · SAT Factory{% endblock %}
-{% block main_class %}portfolio{% endblock %}
+{% block main_class %}record{% endblock %}
 {% block body_class %}portfolio-site{% endblock %}
 {% block extra_styles %}
 {% include "portfolio_head.html" %}
 {% endblock %}
 {% block brand_header %}{% set portfolio_page = 'results' %}{% include "portfolio_header.html" %}{% endblock %}
 {% block content %}
-<div class="pf-sheet">
-<section class="pf-files-intro" aria-labelledby="results-title">
-    <div class="pf-files-intro__text">
-        <h1 id="results-title" class="pf-name pf-lines">
-            <span class="pf-line"><span data-line class="pf-line__a">My students’</span></span>
-            <span class="pf-line"><span data-line class="pf-line__b">results</span></span>
-        </h1>
-    </div>
-    <p class="pf-lead pf-files-intro__lead" data-load>{{ figures.count }} students I have taught. Their average total is {{ figures.average }}, and the highest is {{ figures.best_total }}.</p>
+<div class="rec-page">
+<header class="rec-head">
+    <h1 class="rec-name">My students’ results</h1>
+    <p class="rec-lead">{{ figures.count }} students I have taught, ranked by SAT total. Their average total is {{ figures.average }}, and the highest is {{ figures.best_total }}. Record as of {{ tutor.record_date }}.</p>
+</header>
+<section class="rec-section rec-section--first" aria-label="Results">
+    {{ results_table(figures.ranked, tutor, detail=True) }}
 </section>
-
-{% for file in files %}
-<section class="pf-file pf-file--{{ file.key }}" id="file-{{ file.key }}" aria-labelledby="file-{{ file.key }}-title">
-    <header class="pf-file__head" data-reveal>
-        <h2 id="file-{{ file.key }}-title" class="pf-head">{{ file.title }}</h2>
-        {% if file.intro %}<p>{{ file.intro }}</p>{% endif %}
-    </header>
-    <div class="pf-file__reports" data-reveal-group>
-        {% for result in file.results %}
-        <article class="pf-report" id="result-{{ result.id }}" aria-labelledby="student-{{ result.id }}" data-total="{{ result.total }}">
-            <h3 id="student-{{ result.id }}" class="pf-report__name">{{ result.name }}</h3>
-            <p class="pf-report__total"><span class="pf-report__score">{{ result.total }}</span><span class="pf-report__of">total</span></p>
-            <div class="pf-report__scale" aria-hidden="true">
-                <div class="pf-report__rail" data-mine="{{ tutor.sat }}"><span data-fill></span><span class="pf-report__mine"></span></div>
-                <div class="pf-report__ticks"><span>400</span><span class="pf-report__mine-label">my {{ tutor.sat }}</span><span>1600</span></div>
-            </div>
-            <dl class="pf-report__sections">
-                <div><dt>Reading and Writing</dt><dd>{{ result.ebrw }}</dd></div>
-                <div class="pf-report__math"><dt>Math</dt><dd>{{ result.math }}</dd></div>
-            </dl>
-            {% if result.proof %}<p class="pf-report__proof">{{ result.proof }}</p>{% endif %}
-            {% if result.quote %}
-            <details class="pf-report__story">
-                <summary aria-label="Read {{ result.name }}’s story">Read the story</summary>
-                <blockquote><p>“{{ result.quote }}”</p></blockquote>
-            </details>
-            {% endif %}
-        </article>
-        {% endfor %}
-    </div>
-</section>
-{% endfor %}
 </div>
-
-<footer class="pf-back" aria-labelledby="back-title">
-    <div class="pf-back__card pf-back__card--short">
-        <div class="pf-back__message">
-            <h2 id="back-title">See you in class.</h2>
-            <p>These are the results of students I have taught. My own scores, studies and the platform I built are on my portfolio page.</p>
-        </div>
-        <div class="pf-back__address">
-            <ul>
-                {% if tutor.contact %}<li><a href="{{ tutor.contact.href }}">{{ tutor.contact.label }}</a></li>{% endif %}
-                <li><a href="/">My portfolio</a></li>
-                <li><a href="/#about">About me</a></li>
-                {% if tutor.app_links %}<li><a href="/questions">Free SAT practice</a></li>
-                <li><a href="/login">Course portal</a></li>{% endif %}
-            </ul>
-        </div>
-        <p class="pf-back__imprint">© 2026 {{ tutor.name }} · SAT Factory. Scores and quotes are shared with each student’s permission.</p>
-    </div>
-</footer>
+{% include "portfolio_footer.html" %}
 {% endblock %}
-{% block scripts %}<script src="{{ url_for('static', path='/portfolio.js') }}?v=4" defer></script>{% endblock %}

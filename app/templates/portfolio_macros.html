@@ -1,0 +1,35 @@
+{# One shared 400-1600 SAT scale; SVG attributes size it, so no inline style or script is needed under the CSP. #}
+{% macro scale(total, mine=None, own=False) -%}
+<svg class="rec-scale{% if own %} rec-scale--own{% endif %}" viewBox="0 0 1200 8" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <rect class="rec-scale__track" width="1200" height="8"/>
+    <rect class="rec-scale__fill" width="{{ total - 400 }}" height="8"/>
+    {% if mine %}<rect class="rec-scale__mine" x="{{ mine - 402 }}" width="4" height="8"/>{% endif %}
+</svg>
+{%- endmacro %}
+
+{# Students' results, ranked by total; `detail` adds the note and the student's own words. #}
+{% macro results_table(rows, tutor, detail=False) -%}
+<table class="rec-table rec-results">
+    <caption>SAT scores of students I have taught, highest total first. Each bar runs from 400 to 1600; the blue mark is my own {{ tutor.sat }}.</caption>
+    <thead>
+        <tr><th scope="col">Student</th><th scope="col" class="rec-num">Reading and Writing</th><th scope="col" class="rec-num">Math</th><th scope="col" class="rec-total">Total</th></tr>
+    </thead>
+    <tbody>
+        {% for row in rows %}
+        <tr id="result-{{ row.id }}">
+            <th scope="row">
+                {% if detail %}<span class="rec-results__name">{{ row.name }}</span>
+                <span class="rec-results__split"><span class="rec-pair">Reading and Writing {{ row.ebrw }}</span> · <span class="rec-pair">Math {{ row.math }}</span></span>
+                {% if row.note and not row.quote %}<span class="rec-results__note">{{ row.note }}</span>{% endif %}
+                {% if row.quote %}<details class="rec-quote"><summary aria-label="Read {{ row.name }}’s own words">In their own words</summary><blockquote><p>“{{ row.quote }}”</p></blockquote></details>{% endif %}
+                {% else %}<a href="/results#result-{{ row.id }}">{{ row.name }}</a>
+                <span class="rec-results__split"><span class="rec-pair">Reading and Writing {{ row.ebrw }}</span> · <span class="rec-pair">Math {{ row.math }}</span></span>{% endif %}
+            </th>
+            <td class="rec-num">{{ row.ebrw }}</td>
+            <td class="rec-num">{{ row.math }}</td>
+            <td class="rec-total"><span class="rec-total__value">{{ row.total }}</span>{{ scale(row.total, tutor.sat) }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{%- endmacro %}

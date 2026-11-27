@@ -15,11 +15,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts.isolated import isolated_imports
 
 APP_ORIGIN = 'https://sat-factory-portfolio-demo.onrender.com'
-PAGES = {'/': 'index.html', '/results': 'results.html'}
+PAGES = {'/': 'index.html', '/results': 'results.html', '/resume': 'resume.html'}
 # Root-relative links, rewritten so the pages work from any sub-path such as /<repo>/.
 LINKS = [
     ('href="/results#', 'href="results.html#'),
     ('href="/results"', 'href="results.html"'),
+    ('href="/resume"', 'href="resume.html"'),
     ('href="/#teacher"', 'href="./#about"'),
     ('href="/#', 'href="./#'),
     ('href="/questions"', f'href="{APP_ORIGIN}/questions"'),
